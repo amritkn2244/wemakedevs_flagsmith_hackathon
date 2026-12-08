@@ -12,7 +12,7 @@
 |---------------------|-----------|--------------|
 | ![Experiment Dashboard](docs/images/experiment-dashboard.png) | ![Demo Page](docs/images/demo-page.png) | ![Results Page](docs/images/results-page.png) |
 
-**Demo video:** [Watch the demo](https://youtu.be/VPyeC9_WE6k)
+**Demo video:** [Watch the demo](https://drive.google.com/file/d/1vGt8QtyreXN-vJOr_YhgufyR4OK44V3y/view?usp=sharing)
 
 ---
 
@@ -444,9 +444,9 @@ flagsmith-experiment-starter/
 
 ## 👥 Team
 
+- Amrit Kumar Nayak
 - Kiran Kumar Jena
 - Soovam Samal
-- Amrit Kumar Nayak
 - Siddhanto Goswami
 
 ---
@@ -468,4 +468,4 @@ npx tsc --noEmit -p tsconfig.test.json
 
 MIT License - see [LICENSE](LICENSE) for details.
 
-Copyright (c) 2026 Kiran Kumar Jena, Soovam Samal, Amrit Kumar Nayak, Siddhanto Goswami
+Copyright (c) 2026 Amrit Kumar Nayak, Kiran Kumar Jena, Soovam Samal, Siddhanto Goswami
